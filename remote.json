@@ -1,0 +1,20 @@
+{
+  "updated": "2026-12-27 22:02:08",
+  "latest": "0.0.9",
+  "mandatory_min": "",
+  "app_disabled": false,
+  "disabled_versions": [],
+  "disabled_message": "",
+  "package": {
+    "url": "https://gitee.com/yeshen996/tower-analysis-releases/releases/download/rel-tower-analysis-v0.0.9/tower-analysis_0.0.9.zip",
+    "urls": [
+      "https://gitee.com/yeshen996/tower-analysis-releases/releases/download/rel-tower-analysis-v0.0.9/tower-analysis_0.0.9.zip",
+      "https://github.com/yeshen996/tower-analysis-releases/releases/download/rel-tower-analysis-v0.0.9/tower-analysis_0.0.9.zip"
+    ],
+    "sha256": "7ef2f100ccd9e369e91f918d85fb5252d961df6845e92e5457407a26a15b11b4",
+    "size": 51695759,
+    "notes": "塔重分析工具：新增 Gitee/GitHub 双源无感自动更新与公告管理，局域网云端功能不变。"
+  },
+  "announcements": [],
+  "blacklist": []
+}
